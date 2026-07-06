@@ -23,10 +23,11 @@ dQIDAQAB
 -----END PUBLIC KEY-----"""
 
 # 4. Q3: 12-Factor Config (Manually merge the variables)
-Q3_PORT = 8000
-Q3_WORKERS = 1
+Q3_PORT = 8910
+Q3_WORKERS = 12
 Q3_DEBUG = False
-Q3_LOG_LEVEL = "info"
+Q3_LOG_LEVEL = "error"
+Q3_API_KEY = "key-xelgzp52z0"
 
 # 5. Q5: Analytics (Find the API key in the Q5 instruction tab)
 Q5_API_KEY = "ak_b4cf0v6i9pc2un5hzdmhgaqq"
