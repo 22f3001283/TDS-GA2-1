@@ -180,11 +180,10 @@ async def get_count(key: str):
 @app.get("/healthz")
 async def healthz():
     uptime = time.time() - START_TIME
-    try:
-        redis_client.ping()
-        return {"status": "ok", "redis": "up", "uptime_s": uptime}
-    except Exception:
-        return {"status": "error", "redis": "down", "uptime_s": uptime}
+    return {
+        "status": "ok",
+        "uptime_s": uptime
+    }
 
 @app.get("/work")
 async def do_work(n: int = 1):
